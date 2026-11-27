@@ -1,0 +1,61 @@
+<html>
+<head>
+<title>javascriptbasic1</title>
+<style>
+    body {
+            font-family: Arial, sans-serif;
+            background-color: #c4d67c;
+            /* text-align: center; */
+            margin: 100px;
+        }
+        .main-wrapper {
+            display: flex;
+            gap: 80px; 
+            margin-top: 60px;
+            font-family: Arial, sans-serif;
+        }
+        .box {
+            border: 6px solid #539df2;
+            padding: 50px;
+            width: 290px;
+            border-radius: 8px;
+            background-color: #40838f;
+        }
+        #sweetsContainer {
+            display: none;
+            background-color: #11d497;
+            border-color: #e3a7dd;
+        }
+        button {
+            padding: 20px 44px;
+            cursor: pointer;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body dir="rtl">
+ اضهار التربيع  = <button onclick="square()" id="btn">number</button>
+<br>
+ اضهار التاريخ = <button onclick="showDate()" id="btn2">TimeDate</button>
+    <p id="myBox" > النص الاصلي </p><br>
+ <button onclick="addNewElement()">اضف حاويه نصية</button>
+ <div class="main-wrapper">
+        <div class="box">
+            <h3> قائمة الاصناف </h3>
+            <button onclick="showMenu()">إظهار قائمة الأصناف</button>
+        </div>
+        <div class="box" id="sweetsContainer">
+            <h3> قائمة المأكولات البحرية </h3>
+            <ul>
+                <li> جمبري </li>
+                <li> السلمون </li>
+                <li> حوت </li>
+                <li> تونة </li>
+                <li> سوشي </li>
+            </ul>
+            <button onclick="hideMenu()">إخفاء</button>
+        </div>
+    </div>
+</body>
+<script src="33.js">1</script>
+</html>
